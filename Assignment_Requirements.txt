@@ -1,0 +1,24 @@
+# Requirement:
+- Slack bot receives request
+- n8n workflow triggered
+- AI determines ingredients
+- Reply sent back to same Slack channel
+- Entire interaction happens inside Slack
+
+Prompt:
+
+@First-Test-SlackApp Chicken Biryani
+@First-Test-SlackApp Mutton Biryani
+
+-------------EMAIL Requirement-------------------
+You did a great job in our last project, very much appreciated​‌
+
+Can we go ahead with the other one which is lined up now!!​‌
+
+Build an n8n automation that reads some data from a Google Sheet, 
+structures that data into a clean email (a subject line and a readable message body), 
+and sends it through Gmail to any email address you choose. The workflow should pull the data, 
+format it into an email, and deliver it end to end without you writing the email by hand.​‌
+
+I have data in a Google Sheet for students, 
+i want an email drafting a message which city contributes a major participants in AI course
